@@ -1,0 +1,302 @@
+/* ===========================================
+   BLACK MONK PICTURES
+   Premium Cinematic Animations
+=========================================== */
+
+/* Global Smooth Animation */
+
+*{
+    transition: all .35s ease;
+}
+
+/* Fade Up */
+
+.fade-up{
+
+    opacity:0;
+    transform:translateY(50px);
+
+}
+
+.fade-up.active{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+/* Fade Left */
+
+.fade-left{
+
+    opacity:0;
+    transform:translateX(-60px);
+
+}
+
+.fade-left.active{
+
+    opacity:1;
+    transform:translateX(0);
+
+}
+
+/* Fade Right */
+
+.fade-right{
+
+    opacity:0;
+    transform:translateX(60px);
+
+}
+
+.fade-right.active{
+
+    opacity:1;
+    transform:translateX(0);
+
+}
+
+/* Zoom */
+
+.zoom{
+
+    opacity:0;
+    transform:scale(.9);
+
+}
+
+.zoom.active{
+
+    opacity:1;
+    transform:scale(1);
+
+}
+
+/* Floating Logo */
+
+.hero-logo img{
+
+    animation:floatLogo 5s ease-in-out infinite;
+
+}
+
+@keyframes floatLogo{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+/* Golden Glow */
+
+.hero-logo img:hover{
+
+    filter:
+
+    drop-shadow(0 0 18px #D4AF37)
+
+    drop-shadow(0 0 35px rgba(212,175,55,.6));
+
+}
+
+/* Poster Hover */
+
+.slide-track img{
+
+    transition:.45s ease;
+
+}
+
+.slide-track img:hover{
+
+    transform:scale(1.08);
+
+    filter:brightness(1);
+
+    box-shadow:
+
+    0 0 25px rgba(212,175,55,.30),
+
+    0 30px 60px rgba(0,0,0,.45);
+
+}
+
+/* Navigation */
+
+nav a{
+
+    position:relative;
+
+}
+
+nav a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:-8px;
+
+width:0;
+
+height:2px;
+
+background:#D4AF37;
+
+transition:.4s;
+
+}
+
+nav a:hover::after{
+
+width:100%;
+
+}
+
+/* Card Animation */
+
+.card{
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:70%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.08),
+
+transparent
+
+);
+
+transform:skewX(-25deg);
+
+transition:.8s;
+
+}
+
+.card:hover::before{
+
+left:150%;
+
+}
+
+/* Button */
+
+button{
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+button:hover{
+
+transform:translateY(-3px);
+
+}
+
+/* Footer Fade */
+
+footer{
+
+animation:fadeFooter 1.5s;
+
+}
+
+@keyframes fadeFooter{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+/* Hero Fade */
+
+.hero{
+
+animation:heroFade 1.4s;
+
+}
+
+@keyframes heroFade{
+
+from{
+
+opacity:0;
+
+transform:scale(1.05);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+/* Smooth Image Corners */
+
+img{
+
+border-radius:20px;
+
+}
+
+/* Selection Color */
+
+::selection{
+
+background:#D4AF37;
+
+color:#111;
+
+}

@@ -1,0 +1,221 @@
+/* ======================================
+   RESPONSIVE DESIGN
+   Black Monk Pictures
+====================================== */
+
+/* ---------- Large Laptop ---------- */
+
+@media (max-width:1200px){
+
+    .navbar{
+        width:95%;
+    }
+
+    .hero-logo img{
+        width:220px;
+    }
+
+    .slide-track img{
+        width:220px;
+        height:330px;
+    }
+
+}
+
+
+/* ---------- Tablet ---------- */
+
+@media (max-width:992px){
+
+    .navbar{
+        flex-direction:column;
+        height:auto;
+        padding:20px 0;
+    }
+
+    nav ul{
+        gap:25px;
+        margin-top:15px;
+    }
+
+    .hero{
+        height:85vh;
+    }
+
+    .hero-logo img{
+        width:180px;
+    }
+
+    .slide-track img{
+        width:180px;
+        height:270px;
+        margin:0 12px;
+    }
+
+    .about h2{
+        font-size:36px;
+    }
+
+    .about p{
+        font-size:17px;
+        line-height:1.8;
+    }
+
+    .quick-links{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+}
+
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:768px){
+
+    header{
+        backdrop-filter:none;
+    }
+
+    .navbar{
+
+        flex-direction:column;
+
+        padding:15px;
+
+    }
+
+    .logo img{
+        height:45px;
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:18px;
+
+        margin-top:15px;
+
+    }
+
+    nav a{
+
+        font-size:14px;
+
+    }
+
+    .hero{
+
+        height:70vh;
+
+    }
+
+    .hero-logo img{
+
+        width:140px;
+
+    }
+
+    .slide-track{
+
+        width:auto;
+
+    }
+
+    .slide-track img{
+
+        width:140px;
+
+        height:210px;
+
+        margin:0 8px;
+
+        border-radius:16px;
+
+    }
+
+    .about{
+
+        padding:80px 30px;
+
+    }
+
+    .about h2{
+
+        font-size:30px;
+
+    }
+
+    .about p{
+
+        font-size:15px;
+
+        line-height:1.8;
+
+    }
+
+    .quick-links{
+
+        grid-template-columns:1fr;
+
+        padding:60px 25px;
+
+    }
+
+    .card{
+
+        padding:50px 20px;
+
+    }
+
+    .card h3{
+
+        font-size:24px;
+
+    }
+
+}
+
+
+/* ---------- Small Phones ---------- */
+
+@media (max-width:480px){
+
+    .hero-logo img{
+
+        width:120px;
+
+    }
+
+    .slide-track img{
+
+        width:110px;
+
+        height:170px;
+
+    }
+
+    .about h2{
+
+        font-size:26px;
+
+    }
+
+    .about p{
+
+        font-size:14px;
+
+    }
+
+    footer{
+
+        font-size:12px;
+
+        padding:25px;
+
+    }
+
+}

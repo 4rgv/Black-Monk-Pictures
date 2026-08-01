@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Films | Black Monk Pictures</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* Hero */
+
+.films-hero{
+
+height:60vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),
+url("assets/images/banner.jpg") center/cover;
+
+text-align:center;
+
+}
+
+.films-hero h1{
+
+font-size:70px;
+
+font-family:Cinzel,serif;
+
+color:#D4AF37;
+
+letter-spacing:5px;
+
+}
+
+/* Film Cards */
+
+.film-section{
+
+width:90%;
+
+margin:100px auto;
+
+display:flex;
+
+align-items:center;
+
+gap:70px;
+
+padding:50px;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(18px);
+
+border-radius:30px;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:0 25px 60px rgba(0,0,0,.45);
+
+}
+
+.film-section:nth-child(even){
+
+flex-direction:row-reverse;
+
+}
+
+.film-poster img{
+
+width:320px;
+
+border-radius:24px;
+
+box-shadow:0 20px 45px rgba(0,0,0,.55);
+
+transition:.5s;
+
+}
+
+.film-poster img:hover{
+
+transform:scale(1.05);
+
+}
+
+.film-details{
+
+flex:1;
+
+}
+
+.film-details h2{
+
+font-family:Cinzel,serif;
+
+color:#D4AF37;
+
+font-size:42px;
+
+margin-bottom:20px;
+
+}
+
+.meta{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+margin-bottom:25px;
+
+}
+
+.meta span{
+
+padding:8px 18px;
+
+background:#1a1a1a;
+
+border-radius:30px;
+
+font-size:14px;
+
+}
+
+.film-details p{
+
+line-height:2;
+
+color:#d9d9d9;
+
+margin-bottom:30px;
+
+}
+
+.watch-btn{
+
+display:inline-block;
+
+padding:14px 35px;
+
+background:#D4AF37;
+
+color:#111;
+
+text-decoration:none;
+
+font-weight:600;
+
+border-radius:50px;
+
+transition:.35s;
+
+}
+
+.watch-btn:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 15px 35px rgba(212,175,55,.35);
+
+}
+
+@media(max-width:900px){
+
+.film-section{
+
+flex-direction:column !important;
+
+text-align:center;
+
+}
+
+.film-poster img{
+
+width:260px;
+
+}
+
+.films-hero h1{
+
+font-size:48px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+
+<img src="assets/images/logo.png">
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="films.html">Films</a></li>
+
+<li><a href="crew.html">Crew</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="films-hero">
+
+<h1>OUR FILMS</h1>
+
+</section>
+
+<!-- Film 1 -->
+
+<section class="film-section">
+
+<div class="film-poster">
+
+<img src="assets/images/posters/poster2.jpg">
+
+</div>
+
+<div class="film-details">
+
+<h2>Shiva : Part 1</h2>
+
+<div class="meta">
+
+<span>Crime</span>
+
+<span>Thriller</span>
+
+<span>2025</span>
+
+<span>Director : Ruthvik G V</span>
+
+</div>
+
+<p>
+
+A gritty crime thriller short-film exploring revenge, morality and power in a dark realistic world.
+
+</p>
+
+<a href="#" class="watch-btn">
+
+▶ Watch on YouTube
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Film 2 -->
+
+<section class="film-section">
+
+<div class="film-poster">
+
+<img src="assets/images/posters/poster3.jpg">
+
+</div>
+
+<div class="film-details">
+
+<h2>Click : Part 1</h2>
+
+<div class="meta">
+
+<span>Mystery</span>
+
+<span>Suspense</span>
+
+<span>2026</span>
+
+<span>Director : Ruthvik G V</span>
+
+</div>
+
+<p>
+
+A suspense-filled short-film where one photograph changes everything and uncovers a terrifying truth.
+
+</p>
+
+<a href="#" class="watch-btn">
+
+▶ Watch on YouTube
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Film 3 -->
+
+<section class="film-section">
+
+<div class="film-poster">
+
+<img src="assets/images/posters/poster4.jpg">
+
+</div>
+
+<div class="film-details">
+
+<h2>The Love!</h2>
+
+<div class="meta">
+
+<span>Romance</span>
+
+<span>Drama</span>
+
+<span>Yet to be released</span>
+
+<span>Director : Ruthvik G V</span>
+
+</div>
+
+<p>
+
+A upcoming romantic drama short-film that explores the ground reality of love, relationships and the human psyche in a realistic manner.
+
+</p>
+
+<a href="#" class="watch-btn">
+
+▶ Watch on YouTube
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Film 4 -->
+
+<section class="film-section">
+
+<div class="film-poster">
+
+<img src="assets/images/posters/poster1.jpg">
+
+</div>
+
+<div class="film-details">
+
+<h2>BruX</h2>
+
+<div class="meta">
+
+<span>Psychological</span>
+
+<span>Thriller</span>
+
+<span>Yet to be released</span>
+
+<span>Director : Ruthvik G V</span>
+
+</div>
+
+<p>
+
+A upcoming psychological thriller that delves into the human mind, exploring the thin line between reality and illusion.
+
+</p>
+
+<a href="#" class="watch-btn">
+
+▶ Watch on YouTube
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Film 4 -->
+
+<section class="film-section">
+
+<div class="film-poster">
+
+<img src="assets/images/posters/poster5.jpg">
+
+</div>
+
+<div class="film-details">
+
+<h2>Shiva : Part 2</h2>
+
+<div class="meta">
+
+<span>Action</span>
+
+<span>Thriller</span>
+
+<span>Yet to be released</span>
+
+<span>Director : Ruthvik G V</span>
+
+</div>
+
+<p>
+
+A upcoming action thriller sequel/prequel of Shiva : Part 1 short-film that delivers high-octane sequences and intense drama.
+
+</p>
+
+<a href="#" class="watch-btn">
+
+▶ Watch on YouTube
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Black Monk Pictures
+
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
